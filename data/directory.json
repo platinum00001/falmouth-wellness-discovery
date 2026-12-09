@@ -1980,6 +1980,33 @@
           "booking": null,
           "lat": null,
           "lng": null
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "the-clam-man",
+          "name": "The Clam Man",
+          "subcategory": "Seafood market",
+          "summary": "Family-run seafood market and distributor at 15 Boxwood Circle, Falmouth: fresh fish, shellfish, lobster and prepared platters. Falmouth retail Monday–Saturday 10 a.m.–5:30 p.m.",
+          "address": "15 Boxwood Circle, Falmouth, MA 02540",
+          "phone": "+1-508-548-6044",
+          "phoneDisplay": "(508) 548-6044",
+          "website": "https://theclamman.com/",
+          "lat": 41.553006,
+          "lng": -70.610468,
+          "schemaType": "Store",
+          "facts": [
+            "15 Boxwood Circle, Falmouth, MA 02540",
+            "(508) 548-6044",
+            "Mon–Sat 10 a.m.–5:30 p.m."
+          ],
+          "sources": [
+            "theclamman.com/contact"
+          ],
+          "notes": [
+            "Added Dec 8, 2026 from Cape's request 'Dan the clam man'. Most likely match; alternative: Dan's Clams (dansclams.com, Coming Soon page, no address or phone). CONFIRM."
+          ]
         }
       ]
     },
@@ -2990,6 +3017,34 @@
             "Local Wellness Maps Falmouth directory (platinum00001/local-wellness-maps, Oct 26, 2026)"
           ],
           "town": "Woods Hole"
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "falmouth-peer-recovery-center",
+          "name": "Falmouth Peer Recovery Center",
+          "subcategory": "Peer recovery support",
+          "summary": "Free, peer-led recovery support center run by Gandara Center at 769 East Falmouth Highway, East Falmouth: peer support, recovery coaching, support groups, relapse-prevention resources and job-search help. Call (508) 996-8900 for the current schedule.",
+          "address": "769 East Falmouth Highway, East Falmouth, MA 02536",
+          "phone": "+1-508-996-8900",
+          "phoneDisplay": "(508) 996-8900",
+          "website": "https://www.gandaracenter.org/peer-recovery-support-center",
+          "lat": 41.576916,
+          "lng": -70.547756,
+          "schemaType": "NGO",
+          "facts": [
+            "769 East Falmouth Highway, East Falmouth, MA 02536",
+            "(508) 996-8900",
+            "Free peer support"
+          ],
+          "sources": [
+            "Mass.gov, Peer Recovery Support Centers (Falmouth Peer Recovery Center listing)",
+            "Gandara Center, Peer Recovery Support Center"
+          ],
+          "notes": [
+            "Added Dec 8, 2026 from Cape's request 'filmif recovery center'. Most likely match; alternatives: Gosnold's Emerson House (West Falmouth), The Recovery Team (Brick Kiln Rd). CONFIRM."
+          ]
         }
       ]
     },
@@ -3374,6 +3429,34 @@
           "sources": [
             "route28autos.com (home, contact-us, about-us), checked Nov 4, 2026"
           ]
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "bridges-insurance-group",
+          "name": "Bridges Insurance Group, LLC",
+          "subcategory": "Insurance agency (Jones Road, near Homeport)",
+          "summary": "Independent insurance agency at 230 Jones Road, a block from Homeport Plaza at Gifford Street. Home, auto and business insurance. Weekdays 8 a.m. to 5 p.m.",
+          "address": "230 Jones Road, Falmouth, MA 02540",
+          "phone": "+1-508-540-7100",
+          "phoneDisplay": "(508) 540-7100",
+          "website": "https://bridgesinsurancegroupcapecod.com/",
+          "lat": 41.561202,
+          "lng": -70.611136,
+          "schemaType": "InsuranceAgency",
+          "email": "info@bridgesinsurancegroup.com",
+          "facts": [
+            "230 Jones Road, Falmouth, MA 02540",
+            "(508) 540-7100",
+            "Mon–Fri 8 a.m.–5 p.m."
+          ],
+          "sources": [
+            "bridgesinsurancegroupcapecod.com/contact",
+            "Falmouth Chamber of Commerce insurance directory"
+          ],
+          "district": "homeport",
+          "hours": "Mon–Fri 8 a.m.–5 p.m."
         }
       ]
     },
@@ -3750,6 +3833,102 @@
           "booking": null,
           "lat": null,
           "lng": null
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "woods-hole-film-festival",
+          "name": "Woods Hole Film Festival",
+          "subcategory": "Film festival & film programs",
+          "summary": "Independent film festival with year-round film programs, based at 89 Water Street, second floor, Woods Hole. The 36th festival runs July 31–August 7, 2027. Office hours weekdays and Saturdays, 10 a.m.–6 p.m.",
+          "address": "89 Water Street, Second Floor, Woods Hole, MA 02543",
+          "phone": "+1-508-495-3456",
+          "phoneDisplay": "508-495-FILM",
+          "website": "https://woodsholefilmfestival.org/",
+          "email": "info@woodsholefilmfestival.org",
+          "lat": 41.524761,
+          "lng": -70.670912,
+          "schemaType": "Organization",
+          "facts": [
+            "89 Water Street, Second Floor, Woods Hole, MA 02543",
+            "508-495-FILM",
+            "Festival: July 31–August 7, 2027"
+          ],
+          "sources": [
+            "woodsholefilmfestival.org/about-woods-hole-film-festival/contact-us"
+          ]
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "falmouth-museums-on-the-green",
+          "name": "Falmouth Museums on the Green",
+          "subcategory": "Museum",
+          "summary": "The Falmouth Historical Society's two-acre campus at 55–65 Palmer Avenue beside the Village Green: the 1790 Dr. Francis Wicks House, the 1730 Conant House, the Hallett Barn visitor center and gardens. Between seasons the campus opens on set dates; see museumsonthegreen.org.",
+          "address": "55 Palmer Avenue, Falmouth, MA 02540",
+          "phone": "+1-508-548-4857",
+          "phoneDisplay": "(508) 548-4857",
+          "website": "https://museumsonthegreen.org/",
+          "lat": 41.555059,
+          "lng": -70.619475,
+          "schemaType": "Museum",
+          "facts": [
+            "55–65 Palmer Avenue, Falmouth, MA 02540",
+            "(508) 548-4857"
+          ],
+          "sources": [
+            "museumsonthegreen.org/visit-us/hours-and-directions"
+          ]
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "highfield-hall-and-gardens",
+          "name": "Highfield Hall & Gardens",
+          "subcategory": "Museum & gardens",
+          "summary": "The Beebe family's 1878 summer mansion at 56 Highfield Drive, now a restored public hall, galleries and gardens beside Beebe Woods. The grounds are open daily, dawn to dusk; gallery hours and admission are seasonal.",
+          "address": "56 Highfield Drive, Falmouth, MA 02541",
+          "phone": "+1-508-495-1878",
+          "phoneDisplay": "(508) 495-1878",
+          "website": "https://highfieldhallandgardens.org/",
+          "lat": 41.55756,
+          "lng": -70.629128,
+          "schemaType": "Museum",
+          "facts": [
+            "56 Highfield Drive, Falmouth, MA 02541",
+            "(508) 495-1878",
+            "Grounds open daily, dawn to dusk"
+          ],
+          "sources": [
+            "highfieldhallandgardens.org/visit-highfield"
+          ]
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "katharine-lee-bates-statue",
+          "name": "Katharine Lee Bates statue",
+          "subcategory": "Monument",
+          "summary": "Life-size bronze statue of Katharine Lee Bates, author of “America the Beautiful,” by sculptor Lloyd Lillie, on the lawn of Falmouth Public Library at 300 Main Street. Her birthplace at 16 Main Street is a private residence.",
+          "address": "Falmouth Public Library lawn, 300 Main Street, Falmouth, MA 02540",
+          "phone": "+1-508-457-2555",
+          "phoneDisplay": "(508) 457-2555 (library)",
+          "website": "https://www.falmouthpubliclibrary.org/services/special-collections/",
+          "lat": 41.5528547,
+          "lng": -70.614079,
+          "schemaType": "LandmarksOrHistoricalBuildings",
+          "facts": [
+            "300 Main Street, Falmouth, MA 02540",
+            "Public library lawn"
+          ],
+          "sources": [
+            "Historical Marker Database, Katharine Lee Bates marker",
+            "FWD Falmouth Stories (bates-statue)"
+          ]
         }
       ]
     },
@@ -4029,6 +4208,33 @@
           "phoneDisplay": "(508) 548-0099",
           "sources": [
             "windfallmarket.com/contact, checked Oct 29, 2026"
+          ]
+        },
+        {
+          "featured": false,
+          "placeholder": false,
+          "booking": null,
+          "id": "dasilva-farms",
+          "name": "DaSilva Farms",
+          "subcategory": "Farm & farm stand",
+          "summary": "Family-run farm at 104 Brick Kiln Road, Teaticket: fresh eggs, farm-raised chicken, seasonal vegetables and plants, and farm-stand goods. Chicken CSA June–November. Farm stand open daily 10 a.m.–5 p.m.",
+          "address": "104 Brick Kiln Road, Teaticket, MA 02536",
+          "phone": "+1-508-548-1248",
+          "phoneDisplay": "508-548-1248",
+          "website": "https://www.dasilvafarmsfalmouth.com/",
+          "email": "DaSilvaFarms02536@gmail.com",
+          "lat": 41.57941,
+          "lng": -70.584595,
+          "schemaType": "Store",
+          "facts": [
+            "104 Brick Kiln Road, Teaticket, MA 02536",
+            "508-548-1248"
+          ],
+          "sources": [
+            "dasilvafarmsfalmouth.com (home, contact)"
+          ],
+          "notes": [
+            "Added Dec 8, 2026 from Cape's request 'da silver farm'."
           ]
         }
       ]
